@@ -1,0 +1,9 @@
+// Resources embedded in VisibleWeather.exe: app icon, SVG geometry sources, city table.
+// Build from the project root:  windres -O coff -i src/VisibleWeather.rc -o VisibleWeather.res
+101 ICON "icon/clouds-and-sun.ico"
+201 RCDATA "icon/sun-solid-full.svg"
+202 RCDATA "icon/cloud-solid-full.svg"
+203 RCDATA "icon/cloud-showers-heavy-solid-full.svg"
+204 RCDATA "icon/snowflake-regular-full.svg"
+205 RCDATA "icon/gear-solid-full.svg"
+301 RCDATA "data/cities.tsv"
